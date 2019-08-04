@@ -12,7 +12,7 @@ Eclipse permet de rétablir les fins de ligne Windows lors de la modification d'
 
 > Pour récupérer la fin de ligne Windows, j'ai supprimé les deux dernières lignes d'un document depuis le code source d'une page ouverte avec Eclipse et j'ai refermé la parenthèse fermante "}" du code source.
 
-> Depuis Eclipse : Clic droit / Code source / Nettoyer le document / On peut choisir de remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.
+> Clic droit / Code source / Nettoyer le document / On peut choisir de remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.
 
 https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse#Convertir_les_d.C3.A9limiteurs_de_ligne
 
@@ -24,7 +24,7 @@ Le terminal étant sous Linux et le script de nettoyage PSR-2 un script python, 
 
 > Pour récupérer la fin de ligne Windows, j'ai supprimé les deux dernières lignes d'un document depuis le code source d'une page ouverte avec Eclipse et j'ai refermé la parenthèse fermante "}" du code source.
 
-> Depuis Eclipse : Clic droit / Code source / Nettoyer le document / On peut choisir de remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.
+> Clic droit / Code source / Nettoyer le document / On peut choisir de remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.
 
 https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developpeur#Php-codeSniffer
 
