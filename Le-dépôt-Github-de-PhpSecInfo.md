@@ -30,4 +30,10 @@ https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developp
 
 ### Formater le code source en PSR-2 directement depuis Eclipse
 
-Todo
+Vérifier que Eclipse est configuré pour format PHP en PSR-2.
+
+Fenêtre / Préférences / PHP / Code Style / Formatter / Active profile: PSR-2
+
+Indenter le code PHP en PSR-2 depuis le fichier ouvert, faire un clic droit sur le code, Code source, Formater.
+
+Cette méthode directement depuis Eclipse devrait éviter la perte de la fin de ligne Windows spécifique au dépôt Github créé initialement sous Windows.
