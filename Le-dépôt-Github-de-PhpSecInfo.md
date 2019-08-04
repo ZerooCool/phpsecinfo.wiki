@@ -30,7 +30,7 @@ https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developp
 
 ### Formater le code source en PSR-2 directement depuis Eclipse
 
-Vérifier que Eclipse est configuré pour format PHP en PSR-2.
+Vérifier que Eclipse est configuré pour indenter PHP en PSR-2.
 
 Fenêtre / Préférences / PHP / Code Style / Formatter / Active profile: PSR-2
 
