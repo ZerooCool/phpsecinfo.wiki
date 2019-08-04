@@ -18,7 +18,7 @@ https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse#Convertir_
 
 ## Nettoyer le code en PSR-2
 
-Utiliser le script Php-codeSniffer depuis le terminal linux va réindenter le code aux normes PSR-2 mais les fins de ligne Windows vont également être supprimées pour laisser place à des fins de ligne Unix.
+Utiliser le script Php-codeSniffer depuis le terminal Linux va réindenter le code aux normes PSR-2 mais les fins de ligne Windows vont également être supprimées pour laisser place à des fins de ligne Unix.
 
 Le terminal étant sous Linux et le script de nettoyage PSR-2 un script python, ça laisse peu de chance à la fin de ligne Windows d'être conservée.
 
