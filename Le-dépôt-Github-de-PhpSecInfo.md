@@ -6,9 +6,13 @@ La fin de ligne du code partagé sur le dépôt doit finir avec une fin de ligne
 
 ## Utilisation du dépôt PhpSecInfo depuis GNU/Linux
 
-### Utiliser l'IDE Eclipse
+### Utiliser Eclipse
 
-Lien
+https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
+
+### Utiliser Git avec Eclipse
+
+https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
 
 ### Délimiteur de fin de ligne au cas par cas
 
@@ -18,7 +22,7 @@ Eclipse permet de rétablir les fins de ligne Windows lors de la modification d'
 
 `Pour rétablir une fin de ligne Windows, supprimer le dernier caractère visible d'un document depuis le code source d'une page ouverte avec Eclipse puis le ressaisir.`
 
-`Cliquer droit / Code source / Nettoyer le document / On peut choisir de remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`
+`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`
 
 https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse#Convertir_les_d.C3.A9limiteurs_de_ligne
 
@@ -35,7 +39,7 @@ Le terminal étant sous Linux et le script de nettoyage PSR-2 un script python, 
 
 `Pour rétablir une fin de ligne Windows, supprimer le dernier caractère visible d'un document depuis le code source d'une page ouverte avec Eclipse puis le ressaisir.`
 
-`Cliquer droit / Code source / Nettoyer le document / On peut choisir de remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`
+`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`
 
 https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developpeur#Php-codeSniffer
 
@@ -53,4 +57,4 @@ Relancer la méthode suivante en cas de doute sur le type de fin de ligne appliq
 
 `Pour rétablir une fin de ligne Windows, supprimer le dernier caractère visible d'un document depuis le code source d'une page ouverte avec Eclipse puis le ressaisir.`
 
-`Cliquer droit / Code source / Nettoyer le document / On peut choisir de remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`
+`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`
