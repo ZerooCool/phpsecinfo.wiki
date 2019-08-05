@@ -32,7 +32,7 @@ Depuis la vue PHP, cliquer droit sur le dossier principale du dépôt Git qui se
 
 `Propriétés / Ressources / Nouveau délimiteur de ligne du fichier texte : Windows`
 
-### Nettoyer le code en PSR-2 avec un script
+### Nettoyer le code en PSR-2 avec le script Php-codeSniffer
 
 <strike>Utiliser le script Php-codeSniffer depuis le terminal Linux va réindenter le code aux normes PSR-2 mais les fins de ligne Windows vont également être supprimées pour laisser place à des fins de ligne Unix.
 
