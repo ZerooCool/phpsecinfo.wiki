@@ -24,7 +24,7 @@ Eclipse permet de rétablir les fins de ligne Windows lors de la modification d'
 
 `Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`
 
-https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse#Convertir_les_d.C3.A9limiteurs_de_ligne
+https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse#Convertir_les_d.C3.A9limiteurs_de_fin_de_ligne
 
 ### Délimiteur de fin de ligne au cas par cas pour tout le dépôt
 
