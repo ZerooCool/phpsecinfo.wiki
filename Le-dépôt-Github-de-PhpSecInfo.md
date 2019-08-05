@@ -29,7 +29,8 @@ https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse#Convertir_
 ### Délimiteur de fin de ligne pour tout le dépôt
 
 Depuis la vue PHP, cliquer droit sur le dossier principale du dépôt Git qui se trouve tout en haut à gauche, dans l'explorateur de projets.
-Propriétés / Ressources / Nouveau délimiteur de ligne du fichier texte : Windows
+
+`Propriétés / Ressources / Nouveau délimiteur de ligne du fichier texte : Windows`
 
 ### Nettoyer le code en PSR-2 avec un script
 
