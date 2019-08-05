@@ -47,9 +47,9 @@ https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developp
 
 Vérifier que Eclipse est configuré pour l'indentation de PHP en PSR-2.
 
-`Fenêtre / Préférences / PHP / Code Style / Formatter / Active profile: PSR-2
+`Fenêtre / Préférences / PHP / Code Style / Formatter / Active profile: PSR-2`
 
-Cliquer droit dans le code, Code source, Formater, pour indenter ce code en PSR-2`
+`Cliquer droit dans le code, Code source, Formater, pour indenter ce code en PSR-2`
 
 Utiliser PSR-2 depuis Eclipse conserve la fin actuelle dans chaque fichier du dépôt Git.
 
