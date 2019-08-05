@@ -45,11 +45,11 @@ Vérifier que Eclipse est configuré pour l'indentation de PHP en PSR-2.
 
 `Fenêtre / Préférences / PHP / Code Style / Formatter / Active profile: PSR-2`
 
-Indenter le code PHP en PSR-2 depuis le fichier ouvert en faisant un clic droit sur le code, Code source, Formater.
+Cliquer droit dans le code, Code source, Formater, pour indenter ce code en PSR-2 
 
-Utiliser PSR-2 depuis Eclipse permet de conserver la fin de ligne Windows dans chaque fichier du projet.
+Utiliser PSR-2 depuis Eclipse conserve la fin actuelle dans chaque fichier du dépôt Git.
 
-Si on ne connait pas la méthode de fin de ligne appliquée au fichier, on relance la méthode manuelle.
+Relancer la méthode suivante en cas de doute sur le type de fin de ligne appliqué au fichier.
 
 `Pour rétablir une fin de ligne Windows, supprimer le dernier caractère visible d'un document depuis le code source d'une page ouverte avec Eclipse puis le ressaisir.`
 
