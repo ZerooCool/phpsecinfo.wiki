@@ -26,7 +26,7 @@ Eclipse permet de rétablir les fins de ligne Windows lors de la modification d'
 
 https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse#Convertir_les_d.C3.A9limiteurs_de_fin_de_ligne
 
-### Délimiteur de fin de ligne au cas par cas pour tout le dépôt
+### Délimiteur de fin de ligne pour tout le dépôt
 
 Depuis la vue PHP, cliquer droit sur le dossier principale du dépôt Git qui se trouve tout en haut à gauche, dans l'explorateur de projets.
 Propriétés / Ressources / Nouveau délimiteur de ligne du fichier texte : Windows
