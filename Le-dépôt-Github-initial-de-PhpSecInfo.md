@@ -20,13 +20,14 @@ https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
 
 Éditer un fichier depuis Linux va remplacer la fin de ligne Windows par une fin de ligne Unix.
 
-Eclipse permet de rétablir les fins de ligne, mais, il ne va pas être nécessaire de le faire !
+Eclipse permet de rétablir la fin de ligne Windows mais il ne va pas être nécessaire de le faire !
 
 <strike>Eclipse permet de rétablir les fins de ligne Windows lors de la modification d'une page du projet :</strike>
 
 <strike>`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`</strike>
 
-<strike>Soit, depuis un dossier ou un fichier, avec le menu Fichier / Convertir les déliminteurs de ligne en "Windows".</strike>
+<strike>Soit, depuis un dossier ou un fichier : 
+`Fichier / Convertir les déliminteurs de ligne en "Windows"`</strike>
 
 ## Convertir la fin de ligne en Unix
 
@@ -35,8 +36,6 @@ Eclipse permet de rétablir les fins de ligne, mais, il ne va pas être nécessa
 Depuis la vue PHP, cliquer droit sur le dossier principale du dépôt Git qui se trouve tout en haut à gauche, dans l'explorateur de projets.
 
 `Propriétés / Ressources / Nouveau délimiteur de ligne du fichier texte : Unix`
-
-https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
 
 ### Nettoyer le code en PSR-2 avec le script Php-codeSniffer
 
@@ -54,7 +53,7 @@ Vérifier que Eclipse est configuré pour indenter PHP en PSR-2.
 
 `Cliquer droit dans le code, Code source, Formater, pour indenter le code en PSR-2`
 
-Utiliser PSR-2 depuis Eclipse directement va conserver la fin de ligne existante dans chaque fichier du dépôt Git.
+Utiliser PSR-2 depuis Eclipse devrait conserver la fin de ligne existante dans chaque fichier du dépôt Git.
 
 https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse#Indenter_le_code_en_PSR_.2F_PSR-2
 
@@ -63,18 +62,24 @@ https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse#Indenter_le_code_en
 ### Configurer le programme Git
 Cette configuration est propre à votre programme Git, en local, et, différente en fonction de votre système !
 
+Vous devez donc avoir configuré proprement votre Git sur votre système avec les commandes :
+
 Pour Git sur Linux :
 Donner des fins de ligne en CRLF lors d'extraction sous Windows mais en LF sous Mac et Linux et dans le dépôt.
 `git config --global core.autocrlf input`
 
 Pour Git sur Windows :
-`git config --global core.autocrlf true`
-`# Vérifier :`
-`# git config --global core.safecrlf=true`
+```git config --global core.autocrlf true
+# Vérifier :
+# git config --global core.safecrlf=true```
 
 ### Paramétrer le référentiel Git
 
-Il suffit d'ajouter le fichier .gitattributes dans le projet, avec les paramètres correspondants à un projet web.
-Les paramètres pour le web sont proposés ici : https://gitattributes.io/api/web
+Le référentiel, c'est le projet Git téléchargé depuis Github.
 
-https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows#Param.C3.A9trer_un_r.C3.A9f.C3.A9rentiel_Git
+Le fichier .gitattributes permet de définir une bonne configuration Git multi-système.
+
+Le fichier .gitattributes a été ajouté avec une configuration correspondante à un projet web :
+La configuration pour le web est proposée ici : https://gitattributes.io/api/web
+
+https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
