@@ -26,9 +26,9 @@ Eclipse permet de rétablir la fin de ligne Windows mais il ne va pas être néc
 
 <strike>`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`</strike>
 
-<strike>Soit, depuis un dossier ou un fichier : 
+<strike>Soit, depuis un dossier ou un fichier :</strike>
 
-`Fichier / Convertir les déliminteurs de ligne en "Windows"`</strike>
+<strike>`Fichier / Convertir les délimiteurs de ligne en "Windows"`</strike>
 
 ## Convertir la fin de ligne en Unix
 
