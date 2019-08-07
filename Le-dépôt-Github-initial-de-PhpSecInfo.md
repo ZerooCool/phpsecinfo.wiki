@@ -27,6 +27,7 @@ Eclipse permet de rétablir la fin de ligne Windows mais il ne va pas être néc
 <strike>`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`</strike>
 
 <strike>Soit, depuis un dossier ou un fichier : 
+
 `Fichier / Convertir les déliminteurs de ligne en "Windows"`</strike>
 
 ## Convertir la fin de ligne en Unix
@@ -69,9 +70,11 @@ Donner des fins de ligne en CRLF lors d'extraction sous Windows mais en LF sous 
 `git config --global core.autocrlf input`
 
 Pour Git sur Windows :
-```git config --global core.autocrlf true
+```
+git config --global core.autocrlf true
 # Vérifier :
-# git config --global core.safecrlf=true```
+# git config --global core.safecrlf=true
+```
 
 ### Paramétrer le référentiel Git
 
@@ -81,5 +84,9 @@ Le fichier .gitattributes permet de définir une bonne configuration Git multi-s
 
 Le fichier .gitattributes a été ajouté avec une configuration correspondante à un projet web :
 La configuration pour le web est proposée ici : https://gitattributes.io/api/web
+
+`git add --renormalize .`
+`git commit -m "git add --renormalize ."`
+`git push origin phpsecinfo-zeroocool-v0.2.1`
 
 https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
