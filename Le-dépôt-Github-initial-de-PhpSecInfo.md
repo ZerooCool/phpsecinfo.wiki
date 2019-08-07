@@ -58,10 +58,10 @@ Utiliser PSR-2 depuis Eclipse devrait conserver la fin de ligne existante dans c
 
 https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse#Indenter_le_code_en_PSR_.2F_PSR-2
 
-## Finaliser la bonne configuration générale pour l'usage de la fin de ligne Unix / Windows en fonction du système
+## Configuration générale pour Unix / Windows
 
-### Configurer le programme Git
-Cette configuration est propre à votre programme Git, en local, et, différente en fonction de votre système !
+### Configurer votre programme Git !
+Cette configuration est propre à votre programme Git et à votre système !
 
 Vous devez donc avoir configuré proprement votre Git sur votre système avec les commandes :
 
