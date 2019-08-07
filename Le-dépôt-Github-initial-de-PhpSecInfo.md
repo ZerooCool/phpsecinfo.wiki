@@ -85,8 +85,10 @@ Le fichier .gitattributes permet de définir une bonne configuration Git multi-s
 Le fichier .gitattributes a été ajouté avec une configuration correspondante à un projet web :
 La configuration pour le web est proposée ici : https://gitattributes.io/api/web
 
-`git add --renormalize .`
-`git commit -m "git add --renormalize ."`
-`git push origin phpsecinfo-zeroocool-v0.2.1`
+```
+git add --renormalize .
+git commit -m "git add --renormalize ."
+git push origin phpsecinfo-zeroocool-v0.2.1
+```
 
 https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
