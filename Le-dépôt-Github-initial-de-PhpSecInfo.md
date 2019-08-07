@@ -1,0 +1,80 @@
+# Le dépôt Github initial de PhpSecInfo
+
+## Le dépôt initial de PhpSecInfo a été créé depuis Windows
+
+La fin de ligne du code partagé sur le dépôt ajoute une fin de ligne Windows.
+
+Ce n'est pas adapté pour la collaboration Windows <-> Linux
+
+## Utilisation du dépôt PhpSecInfo depuis GNU/Linux
+
+### Utiliser Eclipse
+
+https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
+
+### Utiliser Git avec Eclipse
+
+https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
+
+### Délimiteur de fin de ligne Windows
+
+Éditer un fichier depuis Linux va remplacer la fin de ligne Windows par une fin de ligne Unix.
+
+Eclipse permet de rétablir les fins de ligne, mais, il ne va pas être nécessaire de le faire !
+
+<strike>Eclipse permet de rétablir les fins de ligne Windows lors de la modification d'une page du projet :</strike>
+
+<strike>`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`</strike>
+
+<strike>Soit, depuis un dossier ou un fichier, avec le menu Fichier / Convertir les déliminteurs de ligne en "Windows".</strike>
+
+## Convertir la fin de ligne en Unix
+
+### Délimiteur de fin de ligne Unix pour tout le dépôt
+
+Depuis la vue PHP, cliquer droit sur le dossier principale du dépôt Git qui se trouve tout en haut à gauche, dans l'explorateur de projets.
+
+`Propriétés / Ressources / Nouveau délimiteur de ligne du fichier texte : Unix`
+
+https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
+
+### Nettoyer le code en PSR-2 avec le script Php-codeSniffer
+
+Utiliser le script Php-codeSniffer depuis le terminal Linux va réindenter le code aux normes PSR-2 mais les fins de ligne Windows vont également être supprimées pour laisser place aux fins de ligne Unix.
+
+Le terminal étant sous Linux et le script de nettoyage PSR-2 un script python, ça laisse peu de chance à la fin de ligne Windows d'être conservée.
+
+https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developpeur#Php-codeSniffer
+
+### Formater le code source en PSR-2 directement depuis Eclipse
+
+Vérifier que Eclipse est configuré pour indenter PHP en PSR-2.
+
+`Fenêtre / Préférences / PHP / Code Style / Formatter / Active profile: PSR-2`
+
+`Cliquer droit dans le code, Code source, Formater, pour indenter le code en PSR-2`
+
+Utiliser PSR-2 depuis Eclipse directement va conserver la fin de ligne existante dans chaque fichier du dépôt Git.
+
+https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse#Indenter_le_code_en_PSR_.2F_PSR-2
+
+## Finaliser la bonne configuration générale pour l'usage de la fin de ligne Unix / Windows en fonction du système
+
+### Configurer le programme Git
+Cette configuration est propre à votre programme Git, en local, et, différente en fonction de votre système !
+
+Pour Git sur Linux :
+Donner des fins de ligne en CRLF lors d'extraction sous Windows mais en LF sous Mac et Linux et dans le dépôt.
+`git config --global core.autocrlf input`
+
+Pour Git sur Windows :
+`git config --global core.autocrlf true`
+`# Vérifier :`
+`# git config --global core.safecrlf=true`
+
+### Paramétrer le référentiel Git
+
+Il suffit d'ajouter le fichier .gitattributes dans le projet, avec les paramètres correspondants à un projet web.
+Les paramètres pour le web sont proposés ici : https://gitattributes.io/api/web
+
+https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows#Param.C3.A9trer_un_r.C3.A9f.C3.A9rentiel_Git
