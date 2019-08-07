@@ -66,7 +66,9 @@ Cette configuration est propre à votre programme Git, en local, et, différente
 Vous devez donc avoir configuré proprement votre Git sur votre système avec les commandes :
 
 Pour Git sur Linux :
+
 Donner des fins de ligne en CRLF lors d'extraction sous Windows mais en LF sous Mac et Linux et dans le dépôt.
+
 `git config --global core.autocrlf input`
 
 Pour Git sur Windows :
