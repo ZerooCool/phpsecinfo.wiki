@@ -78,8 +78,6 @@ git config --global core.autocrlf true
 
 ### Paramétrer le référentiel Git
 
-Le référentiel, c'est le projet Git téléchargé depuis Github.
-
 Le fichier .gitattributes permet de définir une bonne configuration Git multi-système.
 
 Le fichier .gitattributes a été ajouté avec une configuration correspondante à un projet web :
