@@ -84,8 +84,6 @@ Donner des fins de ligne en CRLF lors d'extraction sous Windows mais en LF sous 
 **Pour Git sur Windows** :
 ```
 git config --global core.autocrlf true
-# Vérifier :
-# git config --global core.safecrlf=true
 ```
 
 ### Paramétrer le référentiel Git
