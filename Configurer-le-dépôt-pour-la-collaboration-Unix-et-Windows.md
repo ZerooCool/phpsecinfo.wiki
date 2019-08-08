@@ -73,9 +73,7 @@ https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse#Indenter_le_code_en
 ## Configuration générale pour Unix / Windows
 
 ### Configurer votre programme Git !
-Cette configuration est propre à votre programme Git et à votre système !
-
-Vous devez donc avoir configuré proprement votre Git sur votre système avec les commandes :
+Configurer proprement votre programme Git sur votre système Linux ou Windows :
 
 **Pour Git sur Linux** :
 
