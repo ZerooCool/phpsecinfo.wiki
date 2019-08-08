@@ -34,9 +34,9 @@ Sous Linux l'objectif va être de passer tous les fichiers avec une fin de ligne
 
 Sous Linux et Windows Git devra être configuré localement comme indiqué ci-dessous.
 
-Paramétrer alors le dépôt une seule fois le référentiel Git avec .gitattributes
+Paramétrer alors le référentiel avec .gitattributes
 
-Le dépôt devra être --renormalize et il pourra répondre correctement aux systèmes Linux Mac Windows.
+Utiliser --renormalize et le dépôt répondra correctement aux systèmes Linux Mac Windows.
 
 ## Convertir la fin de ligne en Unix
 
