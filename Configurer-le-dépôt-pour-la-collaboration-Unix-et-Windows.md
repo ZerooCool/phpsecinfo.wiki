@@ -30,6 +30,14 @@ Eclipse permet de rétablir la fin de ligne Windows mais il ne va pas être néc
 
 <strike>`Fichier / Convertir les délimiteurs de ligne en "Windows"`</strike>
 
+Sous Linux l'objectif va être de passer tous les fichiers avec une fin de ligne LF.
+
+Sous Linux et Windows Git devra être configuré localement comme indiqué ci-dessous.
+
+Paramétrer alors le dépôt une seule fois le référentiel Git avec .gitattributes
+
+Le dépôt devra être --renormalize et il pourra répondre correctement aux systèmes Linux Mac Windows.
+
 ## Convertir la fin de ligne en Unix
 
 Les utilisateurs Linux utilisant le dépôt de 2007 doivent passer la fin de ligne des fichiers en LF.
