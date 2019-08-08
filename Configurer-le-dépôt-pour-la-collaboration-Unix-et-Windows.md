@@ -2,7 +2,7 @@
 
 ## Le dépôt initial de PhpSecInfo a été créé depuis Windows
 
-La fin de ligne du code partagé sur le dépôt ajoute une fin de ligne Windows.
+La fin de ligne du code partagé depuis le dépôt initial ajoute une fin de ligne Windows.
 
 Ce n'est pas adapté pour la collaboration Windows <-> Linux
 
