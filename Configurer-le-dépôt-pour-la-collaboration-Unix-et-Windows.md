@@ -32,9 +32,9 @@ Eclipse permet de rétablir la fin de ligne Windows mais il ne va pas être néc
 
 ## Convertir la fin de ligne en Unix
 
-Les utilisateurs Linux utilisant le dépôt initial de 2007 doivent passer la fin de ligne des fichiers en LF.
+Les utilisateurs Linux utilisant le dépôt de 2007 doivent passer la fin de ligne des fichiers en LF.
 
-Les utilisateurs Windows peuvent conserver la fin de ligne CRLF et passer à l'étape de configuration générale.
+Les utilisateurs Windows conservent la fin de ligne CRLF et passent à l'étape de configuration générale.
 
 ### Délimiteur de fin de ligne Unix pour tout le dépôt
 
