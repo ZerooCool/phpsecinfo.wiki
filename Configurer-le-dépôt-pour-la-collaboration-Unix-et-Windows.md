@@ -42,7 +42,7 @@ Utiliser --renormalize et le dépôt répondra correctement aux systèmes Linux 
 
 Les utilisateurs Linux utilisant le dépôt de 2007 doivent passer la fin de ligne des fichiers en LF.
 
-Les utilisateurs Windows conservent la fin de ligne CRLF et passent à l'étape de configuration générale.
+Les utilisateurs Windows avec la fin de ligne CRLF et passent à l'étape de configuration générale.
 
 ### Délimiteur de fin de ligne Unix pour tout le dépôt
 
