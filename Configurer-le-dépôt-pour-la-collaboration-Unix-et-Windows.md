@@ -53,11 +53,15 @@ Configurer proprement le programme Git sur votre système Linux ou Windows.
 
 Permet la fin de ligne CRLF lors d'extraction sous Windows et LF sous Mac, Linux et dans le dépôt.
 
-`git config --global core.autocrlf input`
+```
+git config --global core.autocrlf input
+git config --local core.autocrlf input
+```
 
 **Pour Git sur Windows** :
 ```
 git config --global core.autocrlf true
+git config --local core.autocrlf true
 ```
 
 ### Paramétrer le référentiel Git
