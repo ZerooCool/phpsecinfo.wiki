@@ -8,35 +8,19 @@ Ce n'est pas adapté pour la collaboration Windows <-> Linux
 
 ## Utilisation du dépôt PhpSecInfo depuis GNU/Linux
 
-### Utiliser Eclipse
+### Configurer l'éditeur
 
-https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
+Avec Eclipse installé sous Linux
 
-### Utiliser Git avec Eclipse
+Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Unix.
 
-https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
+Avec Eclipse installé sous Windows
 
-### Délimiteur de fin de ligne Windows
+Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Windows.
 
-Éditer un fichier depuis Linux va remplacer la fin de ligne Windows par une fin de ligne Unix.
+Utiliser Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
 
-Eclipse permet de rétablir la fin de ligne Windows mais il ne va pas être nécessaire de le faire !
-
-<strike>Eclipse permet de rétablir les fins de ligne Windows lors de la modification d'une page du projet :</strike>
-
-<strike>`Cliquer droit / Code source / Nettoyer le document / Remplacer le caractère de fin de ligne pour nettoyer le fichier courant. Choisir la fin de ligne Windows.`</strike>
-
-<strike>Soit, depuis un dossier ou un fichier :</strike>
-
-<strike>`Fichier / Convertir les délimiteurs de ligne en "Windows"`</strike>
-
-Sous Linux l'objectif va être de passer tous les fichiers avec une fin de ligne LF.
-
-Sous Linux et Windows Git devra être configuré localement comme indiqué ci-dessous.
-
-Paramétrer alors le référentiel avec .gitattributes
-
-Utiliser --renormalize et le dépôt devrait fonctionner correctement pour Linux Mac Windows.
+Utiliser Git avec Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
 
 ## Convertir la fin de ligne en Unix
 
@@ -120,4 +104,4 @@ git commit -m "git add --renormalize ."
 # Tous les fichiers qui, à tort, ont été archivés avec des fins de ligne de style Windows seront désormais "renormalisés" pour avoir des fins de ligne de style Unix.
 ```
 
-https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
+Récapitulatif : https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
