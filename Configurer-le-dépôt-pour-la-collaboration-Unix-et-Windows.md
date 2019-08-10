@@ -16,10 +16,10 @@ Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fich
 
 ## Fin de ligne du dépôt original
 
-Depuis Linux :
+Depuis Linux :<br/>
 Pour utiliser le dépôt de 2007 passer la fin de ligne des fichiers en LF avec Code-PhpSniffer.
 
-Depuis Windows :
+Depuis Windows :<br/>
 La fin de ligne devrait être en CRLF. Passer à l'étape de configuration globale de Git.
 
 ## Formater le code en PSR-2
