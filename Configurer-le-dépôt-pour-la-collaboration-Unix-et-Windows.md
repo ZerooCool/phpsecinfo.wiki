@@ -2,10 +2,6 @@
 
 ## Configurer l'éditeur
 
-Utiliser Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
-
-Utiliser Git avec Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
-
 **Avec Eclipse installé sous Linux**
 
 Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" / Unix.
@@ -14,10 +10,16 @@ Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fich
 
 Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" / Windows.
 
-## Fin de ligne du dépôt original
+### Lire la documentation pour Eclipse
+
+Utiliser Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
+
+Utiliser Git avec Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
+
+## Obtenir les bonnes fins de ligne pour le dépôt
 
 Depuis Linux :<br/>
-Pour utiliser le dépôt de 2007 formater les fichiers avec Code-PhpSniffer.
+Pour utiliser le dépôt original de 2007 formater les fichiers avec Code-PhpSniffer.
 
 Depuis Windows :<br/>
 La fin de ligne devrait être en CRLF. (Sinon ajouter une ligne vide à la fin de tous les fichiers.)
