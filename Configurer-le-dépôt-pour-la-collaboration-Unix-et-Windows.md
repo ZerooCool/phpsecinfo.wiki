@@ -8,17 +8,19 @@ Utiliser Git avec Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser
 
 **Avec Eclipse installé sous Linux**
 
-Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Unix.
+Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" / Unix.
 
 **Avec Eclipse installé sous Windows**
 
-Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Windows.
+Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" / Windows.
 
-## Convertir la fin de ligne en Unix
+## Fin de ligne du dépôt original
 
-Depuis Linux - Pour utiliser le dépôt de 2007 passer la fin de ligne des fichiers en LF avec Code-PhpSniffer.
+Depuis Linux :
+Pour utiliser le dépôt de 2007 passer la fin de ligne des fichiers en LF avec Code-PhpSniffer.
 
-Depuis Windows - La fin de ligne devrait être en CRLF. Passer à l'étape de configuration globale de Git.
+Depuis Windows :
+La fin de ligne devrait être en CRLF. Passer à l'étape de configuration globale de Git.
 
 ## Formater le code en PSR-2
 
