@@ -17,7 +17,7 @@ Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fich
 ## Fin de ligne du dépôt original
 
 Depuis Linux :<br/>
-Pour utiliser le dépôt de 2007 passer la fin de ligne des fichiers en LF avec Code-PhpSniffer.
+Pour utiliser le dépôt de 2007 formater la fin de ligne des fichiers en LF avec Code-PhpSniffer.
 
 Depuis Windows :<br/>
 La fin de ligne devrait être en CRLF. Passer à l'étape de configuration globale de Git.
@@ -26,9 +26,9 @@ La fin de ligne devrait être en CRLF. Passer à l'étape de configuration globa
 
 ### Avec Linux et le script Php-codeSniffer
 
-Utiliser le script Php-codeSniffer depuis le terminal Linux va réindenter le code aux normes PSR-2 mais les fins de ligne Windows vont également être supprimées pour laisser place aux fins de ligne Unix.
+Le script Php-codeSniffer utilisé depuis un terminal Linux va réindenter le code aux normes PSR-2 et ajouter une fin de ligne vide à la fin du code source.
 
-Le terminal étant sous Linux et le script de nettoyage PSR-2 un script python, ça laisse peu de chance à la fin de ligne Windows d'être conservée.
+Le terminal étant sous Linux et le script de nettoyage PSR-2 un script python, je suppose que celaça laisse peu de chance à une fin de ligne Windows d'être conservée.
 
 https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developpeur#Php-codeSniffer
 
@@ -38,20 +38,20 @@ Vérifier que Eclipse est configuré pour indenter PHP en PSR-2.
 
 `Fenêtre / Préférences / PHP / Code Style / Formatter / Active profile: PSR-2`
 
-`Cliquer droit dans le code, Code source, Formater, pour indenter le code en PSR-2`
+Cliquer droit dans le code, Code source, Formater, pour indenter le code en PSR-2
 
-Si il n'y a pas de ligne vide à la fin du fichier, en rajouter une !
+**Si il n'y a pas de ligne vide à la fin du fichier, en rajouter une !**
 
 https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse#Indenter_le_code_en_PSR_.2F_PSR-2
 
 ## Configuration générale pour Unix / Windows
 
 ### Configurer votre programme Git !
-Configurer proprement votre programme Git sur votre système Linux ou Windows :
+Configurer proprement le programme Git sur votre système Linux ou Windows.
 
 **Pour Git sur Linux** :
 
-Donner des fins de ligne en CRLF lors d'extraction sous Windows mais en LF sous Mac et Linux et dans le dépôt.
+Permet la fin de ligne CRLF lors d'extraction sous Windows et LF sous Mac, Linux et dans le dépôt.
 
 `git config --global core.autocrlf input`
 
