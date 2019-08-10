@@ -8,19 +8,19 @@ Ce n'est pas adapté pour la collaboration Windows <-> Linux
 
 ## Utilisation du dépôt PhpSecInfo depuis GNU/Linux
 
-### Configurer l'éditeur
-
-Avec Eclipse installé sous Linux
-
-Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Unix.
-
-Avec Eclipse installé sous Windows
-
-Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Windows.
-
 Utiliser Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
 
 Utiliser Git avec Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
+
+### Configurer l'éditeur
+
+**Avec Eclipse installé sous Linux**
+
+Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Unix.
+
+**Avec Eclipse installé sous Windows**
+
+Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" et choisir Windows.
 
 ## Convertir la fin de ligne en Unix
 
