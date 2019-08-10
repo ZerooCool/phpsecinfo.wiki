@@ -24,17 +24,13 @@ Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" 
 
 ## Convertir la fin de ligne en Unix
 
-Les utilisateurs Linux utilisant le dépôt de 2007 doivent passer la fin de ligne des fichiers en LF.
+Depuis Linux - Pour utiliser le dépôt de 2007 passer la fin de ligne des fichiers en LF avec Code-PhpSniffer.
 
-Les utilisateurs Windows avec la fin de ligne CRLF doivent passer à l'étape de configuration globale.
+Depuis Windows - La fin de ligne devrait être en CRLF. Passer à l'étape de configuration globale de Git.
 
-### Délimiteur de fin de ligne Unix pour tout le dépôt
+## Formater le code en PSR-2
 
-Depuis la vue PHP, cliquer droit sur le dossier principale du dépôt Git qui se trouve tout en haut à gauche, dans l'explorateur de projets.
-
-`Propriétés / Ressources / Nouveau délimiteur de ligne du fichier texte : Unix`
-
-### Nettoyer le code en PSR-2 avec le script Php-codeSniffer
+### Avec Linux et le script Php-codeSniffer
 
 Utiliser le script Php-codeSniffer depuis le terminal Linux va réindenter le code aux normes PSR-2 mais les fins de ligne Windows vont également être supprimées pour laisser place aux fins de ligne Unix.
 
@@ -42,7 +38,7 @@ Le terminal étant sous Linux et le script de nettoyage PSR-2 un script python, 
 
 https://wiki.visionduweb.fr/index.php?title=Sommaire_des_tutoriels_pour_developpeur#Php-codeSniffer
 
-### Formater le code source en PSR-2 directement depuis Eclipse
+### Avec Eclipse et son implémentation de Php-codeSniffer
 
 Vérifier que Eclipse est configuré pour indenter PHP en PSR-2.
 
