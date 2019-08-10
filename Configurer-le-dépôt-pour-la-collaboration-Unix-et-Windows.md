@@ -8,11 +8,11 @@ Ce n'est pas adapté pour la collaboration Windows <-> Linux
 
 ## Utilisation du dépôt PhpSecInfo depuis GNU/Linux
 
+### Configurer l'éditeur
+
 Utiliser Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse
 
 Utiliser Git avec Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser_Git_avec_Eclipse
-
-### Configurer l'éditeur
 
 **Avec Eclipse installé sous Linux**
 
