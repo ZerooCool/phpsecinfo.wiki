@@ -2,11 +2,11 @@
 
 ## Configurer l'éditeur
 
-**Avec Eclipse installé sous Linux**
+### Avec Eclipse installé sous Linux
 
 Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" / Unix.
 
-**Avec Eclipse installé sous Windows**
+### Avec Eclipse installé sous Windows
 
 Fenêtre / Général / Espace de travail / "Nouveau délimiteur de ligne du fichier texte" / Windows.
 
