@@ -36,13 +36,13 @@ Sous Linux et Windows Git devra être configuré localement comme indiqué ci-de
 
 Paramétrer alors le référentiel avec .gitattributes
 
-Utiliser --renormalize et le dépôt répondra correctement aux systèmes Linux Mac Windows.
+Utiliser --renormalize et le dépôt devrait fonctionner correctement pour Linux Mac Windows.
 
 ## Convertir la fin de ligne en Unix
 
 Les utilisateurs Linux utilisant le dépôt de 2007 doivent passer la fin de ligne des fichiers en LF.
 
-Les utilisateurs Windows avec la fin de ligne CRLF et passent à l'étape de configuration générale.
+Les utilisateurs Windows avec la fin de ligne CRLF doivent passer à l'étape de configuration globale.
 
 ### Délimiteur de fin de ligne Unix pour tout le dépôt
 
@@ -66,7 +66,7 @@ Vérifier que Eclipse est configuré pour indenter PHP en PSR-2.
 
 `Cliquer droit dans le code, Code source, Formater, pour indenter le code en PSR-2`
 
-Utiliser PSR-2 depuis Eclipse devrait conserver la fin de ligne existante dans chaque fichier du dépôt Git.
+Si il n'y a pas de ligne vide à la fin du fichier, en rajouter une !
 
 https://wiki.visionduweb.fr/index.php?title=Utiliser_Eclipse#Indenter_le_code_en_PSR_.2F_PSR-2
 
@@ -94,9 +94,30 @@ Le fichier .gitattributes a été ajouté avec une configuration correspondante 
 La configuration pour le web est proposée ici : https://gitattributes.io/api/web
 
 ```
+# Afficher les fichiers qui ne sont pas encore commit.
+git status
+
+# Ajouter les fichiers actuels dans le référentiel Git de sorte que le travail ne soit pas perdu.
+git add . -u
+git commit -m "Sauvegarder vos modifications en cours"
+
+# Supprimer tous les fichiers versionnés dans git
+git rm -r --cached .
+
+# C'est avec cette commande que git va changer toutes les EOF avec ce que l'on a spécifié dans le .gitattributes :
+# Les caractères -- correspondent à la branche courante.
+git checkout -- .
+
+# Réinitialiser l'index local et sur le dépôt. ### Vérifier si cette commande est indispensable.
+# git reset --hard
+
+# Ajouter tous les fichiers modifiés en normalisant les fins de ligne.
 git add --renormalize .
+
+# Ajouter les modifications dans le référentiel.
 git commit -m "git add --renormalize ."
-git push origin phpsecinfo-zeroocool-v0.2.1
+
+# Tous les fichiers qui, à tort, ont été archivés avec des fins de ligne de style Windows seront désormais "renormalisés" pour avoir des fins de ligne de style Unix.
 ```
 
 https://wiki.visionduweb.fr/index.php?title=Convertir_les_d%C3%A9limiteurs_de_fin_de_ligne_pour_utiliser_Git_avec_Linux_et_Windows
