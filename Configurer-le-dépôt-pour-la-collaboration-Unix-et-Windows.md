@@ -18,10 +18,12 @@ Utiliser Git avec Eclipse : https://wiki.visionduweb.fr/index.php?title=Utiliser
 
 ## Obtenir les bonnes fins de ligne pour le dépôt
 
-Depuis Linux :<br/>
+### Depuis Linux
+
 Pour utiliser le dépôt original de 2007 formater les fichiers avec Code-PhpSniffer.
 
-Depuis Windows :<br/>
+### Depuis Windows
+
 La fin de ligne devrait être en CRLF. (Sinon ajouter une ligne vide à la fin de tous les fichiers.)
 
 Passer à l'étape de configuration globale de Git.
