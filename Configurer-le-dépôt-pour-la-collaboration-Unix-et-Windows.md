@@ -24,9 +24,7 @@ Pour utiliser le dépôt original de 2007 formater les fichiers avec Code-PhpSni
 
 ### Depuis Windows
 
-La fin de ligne devrait être en CRLF. (Sinon ajouter une ligne vide à la fin de tous les fichiers.)
-
-Passer à l'étape de configuration globale de Git.
+La fin de ligne devrait déjà être en CRLF.
 
 ## Formater le code en PSR-2
 
