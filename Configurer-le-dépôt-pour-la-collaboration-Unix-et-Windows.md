@@ -70,10 +70,11 @@ git config --local core.autocrlf true
 
 ### Paramétrer le référentiel Git
 
-Le fichier .gitattributes permet de définir une bonne configuration Git multi-système.
+Le fichier .gitattributes est ajouté depuis Linux.
 
-Le fichier .gitattributes a été ajouté avec une configuration correspondante à un projet web :
-La configuration pour le web est proposée ici : https://gitattributes.io/api/web
+Son contenu est renseigné avec une configuration web : https://gitattributes.io/api/web
+
+Une fois mis à jour le référentiel Git devrait avoir une bonne configuration Git multi-système.
 
 ```
 # Afficher les fichiers qui ne sont pas encore commit.
